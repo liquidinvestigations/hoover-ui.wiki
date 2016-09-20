@@ -2,19 +2,19 @@
 Hoover UX redesign
 
 ## Features:
-- language detection
-- filter for money related terms: IBAN, sum of money (USD, CHF, EUR etc)
-- filter for address and related terms: telephone, website, email other contact info
-- add and save lists of names, or import from outside and do batch searches or matrix searches 
+- detect language of document
+- identify money related terms: IBAN, sum of money (USD, CHF, EUR etc)
+- identify address and related terms: telephone, website, email other contact info
+- higher-order search: define lists of names, internally or externally (e.g. gist), do batch searches or matrix searches
 - (using annotations highlight?) one click to push entities from findings into lists of names for later batch / matrix searches  
 - have a match-making algorithm across such lists and findings to alert users when they find same entities
 - Entities Extraction and categorization for diagrams, statistics ?
 
 ## UI/UX:
-- tree view integrated to the search results page
-- in listing the search results, signal using an icon the existence of annotated documents
+- search results - tree view
+- search results - flag documents with annotations
 - connections diagram on selected results, where relevant [like in the case of 20 MoF pdfs that contain companies of the same person]
-- have a very simplified admin panel for user including: adding collections, managing group access to collections (minus one-to-one?), managing collections, managing lists for batch/matrix searches
+- admin interface to manage collections and user/group access to them (we already have it: django admin)
 
 ## UI/UX (after screenshare with Stefan)
 - Automatically refresh when choosing to display a certain number of results
@@ -43,5 +43,3 @@ Hoover UX redesign
 ## Security 
 - penetration test ?
 - Django, how safe are the access rights across collections with different group rights 
-
-
