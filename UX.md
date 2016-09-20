@@ -35,6 +35,10 @@ Hoover UX redesign
 - Index date -> Creation Date
 - When hovering over a search result - show if it was annotated, download button, copy link
 
+## UI/UX (mgax ideas)
+- Just above the list of search results, show charts with breakdown by filetype, language, time histogram, duplicates; click on a chart to narrow down the search
+- Externally manage the list of ususal suspects / fucklist / saved searches; once we understand how it can be used, if the flow becomes tedious, we can think about storing them internally.
+
 ## User management and assistance  
 - onboard, password & tokens reset
 - automatic reply message from support@hoover for heads-up on when the reply is coming 
